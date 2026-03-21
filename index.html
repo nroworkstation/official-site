@@ -13,17 +13,16 @@
         h1 { font-size: 2.2em; font-weight: 300; letter-spacing: 1px; color: var(--accent); margin: 0 0 10px 0; }
         .subtitle { color: var(--text-sub); font-size: 0.95em; font-weight: 300; text-transform: uppercase; letter-spacing: 2px; }
         h2 { font-size: 1.4em; font-weight: 400; color: var(--accent); margin-top: 0; margin-bottom: 15px; border-left: 3px solid var(--accent); padding-left: 15px; }
-        p { margin: 0 0 15px 0; color: var(--text-main); font-size: 1.05em; }
         .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-bottom: 50px; }
-        .card { background: var(--card-bg); border: 1px solid var(--border); padding: 30px; border-radius: 16px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); transition: transform 0.2s ease, box-shadow 0.2s ease; }
-        .card:hover { transform: translateY(-3px); box-shadow: 0 10px 15px rgba(0,0,0,0.04); }
+        .card { background: var(--card-bg); border: 1px solid var(--border); padding: 30px; border-radius: 16px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
         .price { display: block; margin-top: 15px; font-weight: 600; color: var(--text-main); font-size: 0.95em; border-top: 1px solid var(--border); padding-top: 15px; }
         .contact-section { background: var(--card-bg); border: 1px solid var(--border); padding: 40px; border-radius: 16px; margin-bottom: 60px; }
-        .contact-item { margin-bottom: 15px; }
+        .contact-item { margin-bottom: 15px; font-size: 1.05em; }
         .contact-item strong { display: inline-block; width: 100px; color: var(--accent); }
-        .legal-footer { font-size: 0.85em; color: var(--text-sub); text-align: center; line-height: 1.8; border-top: 1px solid var(--border); padding-top: 40px; }
-        .legal-footer strong { color: var(--text-main); }
-        @media (max-width: 600px) { .container { padding: 40px 20px; } h1 { font-size: 1.8em; } header { margin-bottom: 30px; } .card { padding: 20px; } .contact-section { padding: 25px; } .contact-item strong { width: auto; display: block; margin-bottom: 5px; } }
+        .legal-footer { font-size: 0.82em; color: var(--text-sub); text-align: left; line-height: 1.8; border-top: 1px solid var(--border); padding-top: 40px; }
+        .legal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 20px; }
+        .payment-icons { filter: grayscale(100%); opacity: 0.5; margin-top: 20px; text-align: center; font-size: 12px; letter-spacing: 2px; }
+        @media (max-width: 600px) { .legal-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -37,30 +36,40 @@
         <section class="card-container">
             <div class="card">
                 <h2>Somatic Wellness</h2>
-                <p>Personalized sessions integrating somatic awareness and meditative practices to support holistic personal growth.</p>
-                <span class="price">Individual Sessions: From $120.00</span>
+                <p>Integrative sessions focused on somatic awareness and personal inner work guidance for balanced well-being.</p>
+                <span class="price">Sessions: From $120.00</span>
             </div>
 
             <div class="card">
-                <h2>Creative Services</h2>
-                <p>Custom digital art, visual storytelling, and meditative PDF guides designed for personal exploration.</p>
-                <span class="price">Digital Art & Products: From $25.00</span>
+                <h2>Multimedia Arts</h2>
+                <p>Digital art commissions, meditative visual guides, and creative multimedia resources for individual exploration.</p>
+                <span class="price">Products: From $25.00</span>
             </div>
         </section>
 
         <section class="contact-section">
             <h2>Connect With Us</h2>
-            <div class="contact-item">
-                <strong>Email</strong> <span>contact@nroacstudio.com</span>
-            </div>
-            <div class="contact-item">
-                <strong>Office</strong> <span>30 N Gould St, Ste R, Sheridan, WY 82801, USA</span>
-            </div>
+            <div class="contact-item"><strong>Email</strong> contact@nroacstudio.com</div>
+            <div class="contact-item"><strong>Address</strong> 30 N Gould St, Ste R, Sheridan, WY 82801, USA</div>
         </section>
 
         <footer class="legal-footer">
-            <p><strong>Terms & Privacy:</strong> We prioritize client privacy. Data is used solely for service delivery and billing via secure processors. Due to the custom nature of our digital services, all sales are final. Specific revision terms apply to art commissions.</p>
-            <p>&copy; 2026 Nine Realms Odyssey Art & Culture Studio LLC. All Rights Reserved.</p>
+            <div class="legal-grid">
+                <div>
+                    <strong>Privacy Policy</strong><br>
+                    We collect minimal data required for billing and service delivery. Your information is never shared or sold. All payments are processed through secure, PCI-compliant partners.
+                </div>
+                <div>
+                    <strong>Refund Policy</strong><br>
+                    Service cancellations require 24-hour notice. For digital products and art commissions, all sales are final once work has commenced. Refunds are processed within 5-10 business days.
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 40px;">
+                &copy; 2026 Nine Realms Odyssey Art & Culture Studio LLC. All Rights Reserved.
+            </p>
+            <div class="payment-icons">
+                VISA &bull; MASTERCARD &bull; AMERICAN EXPRESS &bull; APPLE PAY
+            </div>
         </footer>
     </div>
 
